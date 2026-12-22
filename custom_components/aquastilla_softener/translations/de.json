@@ -1,0 +1,88 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "data": {
+                    "username": "Benutzername",
+                    "password": "Passwort"
+                },
+                "description": "Gib deine E-Mail-Adresse und dein Passwort für Aquastilla ein. SSO-Konten werden nicht unterstützt.",
+                "title": "Einrichtung"
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "state": {
+                "name": "Zustand",
+                "state": {
+                    "brine_refill": "Solebehälter auffüllen",
+                    "salt_dissolve": "Salz auflösen",
+                    "backwash": "Rückspülung",
+                    "brine_collect": "Sole ansaugen",
+                    "fast_wash": "Schnellspülung",
+                    "softening": "Enthärtung"
+                }
+            },
+            "salt_level": {
+                "name": "Salzfüllstand"
+            },
+            "available_water": {
+                "name": "Verfügbare Wassermenge"
+            },
+            "water_usage_today": {
+                "name": "Heutiger Wasserverbrauch"
+            },
+            "expected_regeneration_date": {
+                "name": "Voraussichtlicher Regenerationstermin"
+            },
+            "last_regeneration": {
+                "name": "Letzte Regeneration"
+            },
+            "salt_days_remaining": {
+                "name": "Salzvorrat in Tagen"
+            },
+            "salt_days_max": {
+                "name": "Maximaler Salzvorrat in Tagen"
+            },
+            "regen_percentage": {
+                "name": "Fortschritt der Regeneration"
+            },
+            "firmware_upgrade_percentage": {
+                "name": "Fortschritt des Firmware-Updates"
+            }
+        },
+        "binary_sensor": {
+            "is_online": {
+                "name": "Verbindungsstatus",
+                "state": {
+                    "on": "Online",
+                    "off": "Offline"
+                }
+            },
+            "is_update": {
+                "name": "Aktualisierung",
+                "state": {
+                    "on": "Aktualisierung verfügbar",
+                    "off": "Keine Aktualisierung verfügbar"
+                }
+            }
+        },
+        "switch": {
+            "vacation_mode": {
+                "name": "Urlaubsmodus"
+            }
+        },
+        "button": {
+            "force_regen": {
+                "name": "Regeneration erzwingen"
+            },
+            "close_valve": {
+                "name": "Wasserventil schließen"
+            },
+            "postpone_regeneration": {
+                "name": "Regeneration verschieben"
+            }
+        }
+    }
+}
