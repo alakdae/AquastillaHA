@@ -15,7 +15,7 @@ This integration logs in to the Aquastilla cloud, retrieves device data, and exp
 * 🧂 Salt level monitoring
 * 💧 Daily water usage
 * 🔄 Regeneration history & next expected regeneration
-* 🌍 Multi‑language support (EN / PL)
+* 🌍 Multi‑language support (EN / PL / DE)
 * 🏠 Native Home Assistant config flow (UI setup)
 
 ---
